@@ -5,7 +5,6 @@ import Contact from "@/components/Contact";
 import Faq, { faqSchema } from "@/components/Faq";
 import Reveal from "@/components/Reveal";
 import SearchShift from "@/components/SearchShift";
-import AutomationTasks from "@/components/showcase/AutomationTasks";
 import CommerceCompare from "@/components/showcase/CommerceCompare";
 import {
   ConceptGallery,
@@ -119,19 +118,6 @@ export default async function ServicePage({ params }: Props) {
           </div>
         </div>
       </section>
-
-      {service.slug === "ai-automation" && (
-        <section className="shell pb-24 md:pb-40">
-          <div className="pb-14 md:pb-20">
-            <Eyebrow className="text-stone">Python automation</Eyebrow>
-            <h2 className="display mt-6 max-w-4xl text-5xl md:text-7xl">
-              Your daily busywork,{" "}
-              <em className="text-ember">done before 9&nbsp;AM.</em>
-            </h2>
-          </div>
-          <AutomationTasks />
-        </section>
-      )}
 
       {service.slug === "development" && (
         <>

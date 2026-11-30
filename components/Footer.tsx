@@ -17,8 +17,8 @@ export default function Footer() {
                 {site.name}
               </Link>
               <p className="mt-5 max-w-sm text-[0.9375rem] leading-relaxed text-ash">
-                A new-age services company for AI automation, premium
-                development and modern digital marketing.
+                A development and digital marketing company. We build premium
+                products and make them famous.
               </p>
             </div>
 
@@ -85,7 +85,7 @@ export default function Footer() {
               reserved.
             </p>
             <p>
-              AI automation · Development · Viral content · SEO, AEO &amp; GEO
+              Websites · Apps · E-commerce · Viral content · SEO, AEO &amp; GEO
             </p>
           </div>
         </div>

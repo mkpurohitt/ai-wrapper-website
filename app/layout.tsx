@@ -31,14 +31,12 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default:
-      "AI Wrapper | AI Automation, Premium Development & New-Age Digital Marketing",
+    default: "AI Wrapper | Premium Development & New-Age Digital Marketing",
     template: "%s | AI Wrapper",
   },
   description: site.description,
   keywords: [
-    "AI automation agency",
-    "Python automation",
+    "website development company Mumbai",
     "premium website development",
     "custom e-commerce website",
     "Shopify alternative India",
@@ -76,12 +74,12 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: site.url,
     siteName: site.name,
-    title: "AI Wrapper | Be the answer. Automate the rest.",
+    title: "AI Wrapper | Build it premium. Make it famous.",
     description: site.description,
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Wrapper | Be the answer. Automate the rest.",
+    title: "AI Wrapper | Build it premium. Make it famous.",
     description: site.description,
   },
 };
@@ -102,9 +100,6 @@ const organization = {
   },
   areaServed: "Worldwide",
   knowsAbout: [
-    "AI automation",
-    "AI agents",
-    "Python automation",
     "Web development",
     "App development",
     "Custom software development",

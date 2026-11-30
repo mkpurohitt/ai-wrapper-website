@@ -8,7 +8,7 @@ import { services } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "AI and Python automation, premium web, app, software and e-commerce development, and new-age digital marketing: viral content, SEO, AEO, GEO, Meta Ads, Google Ads and ChatGPT Ads.",
+    "Premium website, app, custom software and e-commerce development, and new-age digital marketing: viral content, SEO, AEO, GEO, Meta Ads, Google Ads and ChatGPT Ads.",
   alternates: { canonical: "/services" },
 };
 
@@ -19,13 +19,13 @@ export default function ServicesPage() {
         <Eyebrow className="text-stone">Services</Eyebrow>
         <h1 className="display mt-8 max-w-5xl text-6xl md:text-8xl lg:text-9xl">
           Everything a modern company needs to{" "}
-          <em className="text-ember">grow and run.</em>
+          <em className="text-ember">stand out and sell.</em>
         </h1>
         <p className="mt-10 max-w-2xl text-lg leading-relaxed text-stone md:text-xl">
-          Three practices that work as one. Automation gives your team time
-          back. Development gives you a product that looks and works like a
-          premium brand. Marketing brings people to it with content they share
-          and search that finds you wherever they ask.
+          Two services that work best together. Development gives you a website,
+          store or app that looks and works like a premium brand. Digital
+          marketing brings the right people to it, with content they share and
+          search that finds you wherever they ask.
         </p>
       </section>
 

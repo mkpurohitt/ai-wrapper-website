@@ -1,6 +1,6 @@
 # AI Wrapper
 
-Marketing site for AI Wrapper: AI automation, premium development and new-age digital marketing (viral content, SEO, AEO, GEO, social and paid media).
+Marketing site for AI Wrapper: premium development and new-age digital marketing (viral content, SEO, AEO, GEO, social and paid media).
 
 Built with Next.js (App Router), Tailwind CSS v4 and Framer Motion.
 

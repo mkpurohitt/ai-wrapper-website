@@ -56,7 +56,7 @@ export default function PortfolioPage() {
           Selected <em className="text-ember">work.</em>
         </h1>
         <p className="mt-10 max-w-2xl text-lg leading-relaxed text-stone md:text-xl">
-          Automations, products and campaigns we have built with our clients.
+          Websites, stores, apps and campaigns we have built with our clients.
         </p>
 
         {categories.length > 0 && (

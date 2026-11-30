@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "AI Wrapper | Be the answer. Automate the rest.";
+export const alt = "AI Wrapper | Build it premium. Make it famous.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -39,14 +39,13 @@ export default function OpengraphImage() {
           letterSpacing: -4,
         }}
       >
+        <div style={{ display: "flex" }}>Build it premium.</div>
         <div style={{ display: "flex" }}>
-          Be the&nbsp;<span style={{ color: "#e8491d" }}>answer.</span>
+          Make it&nbsp;<span style={{ color: "#e8491d" }}>famous.</span>
         </div>
-        <div style={{ display: "flex" }}>Automate the rest.</div>
       </div>
       <div style={{ display: "flex", fontSize: 26, color: "#a5a299" }}>
-        AI automation · Web, app &amp; e-commerce · Viral content · SEO, AEO
-        &amp; GEO
+        Websites · Apps · E-commerce · Viral content · SEO, AEO &amp; GEO
       </div>
     </div>,
     size,

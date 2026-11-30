@@ -4,7 +4,7 @@ export const site = {
   email: "contact@aiwrapper.tech",
   location: "Mumbai, India",
   description:
-    "AI Wrapper is a new-age services company. We automate the boring work with AI and Python, build premium websites, apps and custom stores, and run marketing that people actually share: viral content, SEO, AEO, GEO and paid media.",
+    "AI Wrapper is a development and digital marketing company. We design and build premium websites, apps, custom software and e-commerce stores, then grow them with viral content, SEO, AEO, GEO and performance ads on Meta, Google and ChatGPT.",
 };
 
 export type Faq = { q: string; a: string };
@@ -16,6 +16,8 @@ export type Service = {
   tagline: string;
   short: string;
   intro: string;
+  summary: string;
+  highlights: { title: string; body: string }[];
   capabilities: { title: string; body: string }[];
   outcomes: string[];
   stack: string[];
@@ -24,76 +26,30 @@ export type Service = {
 
 export const services: Service[] = [
   {
-    slug: "ai-automation",
-    index: "01",
-    name: "AI Automation",
-    tagline: "Automate the boring work.",
-    short:
-      "Python scripts and AI agents that take the daily, repetitive tasks off your team. The reports, data entry, follow-ups and file shuffling nobody was hired to do.",
-    intro:
-      "Every team has a list of tasks that eat the first hour of the day: pulling numbers from three tools into one sheet, renaming files, sending the same reminder emails, copying leads into the CRM. We write the Python scripts and AI agents that do that work for you on a schedule, without mistakes, with a person in the loop where judgment matters.",
-    capabilities: [
-      {
-        title: "Python task automation",
-        body: "Scripts that handle your daily chores on a schedule: reports, spreadsheets, emails, file handling, data entry and web scraping.",
-      },
-      {
-        title: "AI agents",
-        body: "Agents that handle support, sales follow-up and back-office work end to end, escalating to a person when confidence is low.",
-      },
-      {
-        title: "Workflow automation",
-        body: "Your CRM, inbox, sheets, billing and internal tools connected so information moves without copy and paste.",
-      },
-      {
-        title: "WhatsApp and chat assistants",
-        body: "Assistants for web, WhatsApp and phone, grounded in your own information so answers stay accurate.",
-      },
-      {
-        title: "Lead and CRM automation",
-        body: "Leads captured, enriched, qualified, routed and followed up automatically, so sales time goes to real conversations.",
-      },
-      {
-        title: "Document and data processing",
-        body: "Invoices, forms, contracts and reports extracted, checked and filed with an audit trail.",
-      },
-    ],
-    outcomes: [
-      "A list of your boring tasks, ranked by hours saved",
-      "Working scripts, agents and workflows, documented and monitored",
-      "A weekly view of tasks run, errors caught and time returned",
-      "Handover so your team can own and extend the system",
-    ],
-    stack: [
-      "Python",
-      "n8n",
-      "OpenAI",
-      "Claude",
-      "Gemini",
-      "WhatsApp Business API",
-      "Google Sheets & Workspace",
-      "CRMs and helpdesks",
-    ],
-    faqs: [
-      {
-        q: "What kind of tasks can you automate?",
-        a: "Anything repetitive and rule-based: daily and weekly reports, moving data between tools, updating spreadsheets, sending reminders and invoices, renaming and filing documents, scraping prices or listings, and first-line replies to customers. If someone does it the same way every day, it is a candidate.",
-      },
-      {
-        q: "Will automation replace our team?",
-        a: "No. It removes the repetitive work so people can spend time on judgment, relationships and craft. Every system we build keeps a person in the loop for decisions that need one.",
-      },
-      {
-        q: "Does it work with the tools we already use?",
-        a: "In most cases, yes. We build on top of your existing tools, such as Excel or Google Sheets, Gmail, WhatsApp, your CRM or accounting software, rather than asking you to switch.",
-      },
-    ],
-  },
-  {
     slug: "development",
-    index: "02",
+    index: "01",
     name: "Development",
     tagline: "Premium, not vibe\u2011coded.",
+    summary:
+      "Your website, store or app is where people decide whether to trust you. We design it around your brand and engineer it to load fast, rank well and sell, so it looks like a premium company built it. Because one did.",
+    highlights: [
+      {
+        title: "Websites",
+        body: "Custom-designed sites and landing pages, fast and built to convert.",
+      },
+      {
+        title: "E-commerce stores",
+        body: "Your own store with payments and delivery built in, and no platform commission.",
+      },
+      {
+        title: "Mobile apps",
+        body: "Polished iOS and Android apps your customers keep on their home screen.",
+      },
+      {
+        title: "Custom software",
+        body: "Dashboards, portals and tools shaped around how your business works.",
+      },
+    ],
     short:
       "New-age websites, apps, custom software and e-commerce stores, designed to look like your brand not like every other template on the internet.",
     intro:
@@ -162,9 +118,29 @@ export const services: Service[] = [
   },
   {
     slug: "digital-marketing",
-    index: "03",
+    index: "02",
     name: "New-Age Digital Marketing",
     tagline: "Content people actually share.",
+    summary:
+      "Attention is earned in the feed and decided in search. We make content people stop for, make sure you are found on Google and inside AI assistants, then scale what works with paid media measured against revenue.",
+    highlights: [
+      {
+        title: "Viral content",
+        body: "Hook-first reels and short-form video, not generic AI clips.",
+      },
+      {
+        title: "SEO, AEO and GEO",
+        body: "Rank on Google, be the answer, and get cited by ChatGPT and Gemini.",
+      },
+      {
+        title: "Paid ads",
+        body: "Meta Ads, Google Ads and ChatGPT Ads, built around intent and margin.",
+      },
+      {
+        title: "Performance and e-commerce",
+        body: "Tracking, attribution, shopping campaigns and cart recovery.",
+      },
+    ],
     short:
       "No boring AI reels. We make content built to go viral, then make sure you are found everywhere people search: Google, social feeds and AI assistants.",
     intro:
@@ -254,62 +230,65 @@ export const services: Service[] = [
 export const homeFaqs: Faq[] = [
   {
     q: "What does AI Wrapper do?",
-    a: "AI Wrapper is a new-age services company based in Mumbai. We do three things: AI automation that takes the boring work off your team, development of premium websites, apps, custom software and e-commerce stores, and new-age digital marketing: viral content, SEO, AEO, GEO and paid media across Meta, Google and AI assistants.",
+    a: "AI Wrapper is a development and digital marketing company based in Mumbai. We build premium websites, apps, custom software and e-commerce stores, and we grow them with viral content, SEO, AEO, GEO and paid ads on Meta, Google and ChatGPT.",
   },
-  services[2].faqs[0],
+  {
+    q: "Can we hire you for just one of the two?",
+    a: "Yes. Many clients start with a new website or store, others come to us only for content and ads. The two work best together, because the people building your site understand the campaigns that will send traffic to it.",
+  },
+  services[0].faqs[0],
+  services[0].faqs[1],
   services[1].faqs[0],
   services[1].faqs[1],
-  services[2].faqs[1],
-  services[0].faqs[0],
   {
-    q: "How does an engagement start?",
-    a: "With a conversation about where you are and what you want to change. From there we run a focused audit and come back with a clear scope, so you know what will be built and how it will be measured before work begins.",
+    q: "How does a project start?",
+    a: "With a short call about where you are and what you want to achieve. We then review your current site, store or channels and come back with a clear scope, timeline and price, so you know exactly what you will get before work begins.",
   },
   {
     q: "Where are you based and who do you work with?",
-    a: "We are based in Mumbai and work with companies anywhere. Our clients are teams that want to grow without adding headcount at the same rate.",
+    a: "We are based in Mumbai and work with brands anywhere, from founders launching their first store to established companies that have outgrown a template.",
   },
 ];
 
 export const approach = [
   {
     step: "01",
-    title: "Diagnose",
-    body: "We audit your operations, data and visibility to find where time and demand are leaking.",
+    title: "Discover",
+    body: "We study your brand, customers and competitors, and audit your current site, store and channels.",
   },
   {
     step: "02",
     title: "Design",
-    body: "You get a scoped plan: what we will build, in what order, and the number each piece should move.",
+    body: "You see the design and the content plan before anything is built, and approve every direction.",
   },
   {
     step: "03",
     title: "Build",
-    body: "We ship in short cycles: live automations, products and campaigns, not slide decks.",
+    body: "We engineer the site, store or app and produce the first content, in short cycles you can follow.",
   },
   {
     step: "04",
-    title: "Compound",
-    body: "We measure, learn and reinvest. Automation frees time; better products convert; content brings the traffic.",
+    title: "Grow",
+    body: "We launch, measure and keep improving: better pages convert, better content brings more of the right people.",
   },
 ];
 
 export const principles = [
   {
-    title: "One team for build and growth",
-    body: "The people building your site and automations understand the marketing that fills them. No hand-offs between a dev shop and an agency.",
+    title: "One team to build and grow",
+    body: "The people designing your site understand the marketing that will fill it. No hand-offs between a dev shop and an agency.",
+  },
+  {
+    title: "Taste over templates",
+    body: "We use AI to move faster, but every design, script and campaign is shaped by people for your brand.",
   },
   {
     title: "Measured against revenue",
-    body: "Hours returned, cost of acquisition, pipeline created. If it cannot be measured, we say so before we start.",
+    body: "Orders, leads and cost of acquisition. Not likes or impressions on their own.",
   },
   {
     title: "Built to be owned",
-    body: "Code, workflows, ad accounts and data stay yours. We document everything so you are never locked in.",
-  },
-  {
-    title: "Humans in the loop",
-    body: "AI does the repetitive work. People keep the decisions that need judgment, taste and accountability.",
+    body: "Code, design files, ad accounts and customer data stay yours. We document everything so you are never locked in.",
   },
 ];
 
@@ -332,7 +311,6 @@ export const labs = [
 ];
 
 export const workCategories = [
-  "AI Automation",
   "Websites",
   "Apps & Software",
   "E-commerce",

@@ -9,12 +9,12 @@ const TEMPLATE_ID = "template_cqm6hcs";
 const PUBLIC_KEY = "bh__PkwX0hPhRQ_22";
 
 const interests = [
-  "AI Automation",
-  "Website / App",
+  "Website",
+  "App / Software",
   "E-commerce store",
   "Viral content",
   "SEO / AEO / GEO",
-  "Paid Media",
+  "Paid ads",
   "Social Media",
   "Not sure yet",
 ];

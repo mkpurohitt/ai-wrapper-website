@@ -7,7 +7,7 @@ import { labs, principles } from "@/lib/site";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "AI Wrapper is a Mumbai-based new-age services company combining AI automation, premium development and modern digital marketing in one team.",
+    "AI Wrapper is a Mumbai-based new-age services company combining premium development and modern digital marketing in one team.",
   alternates: { canonical: "/about" },
 };
 
@@ -20,12 +20,12 @@ const timeline = [
   {
     year: "2025",
     title: "First client systems",
-    body: "We delivered our first production work: data dashboards and automation that took manual effort out of day-to-day operations.",
+    body: "We delivered our first production work: data dashboards that helped a client run day-to-day operations faster.",
   },
   {
     year: "2026",
     title: "A new-age services company",
-    body: "We brought AI automation, premium development and modern marketing (viral content, SEO, AEO, GEO and paid media) together under one roof.",
+    body: "We focused on two things done properly: premium development, and modern marketing built on viral content, SEO, AEO, GEO and paid media.",
   },
 ];
 
@@ -46,22 +46,21 @@ export default function AboutPage() {
         </div>
         <Reveal className="space-y-8 md:col-span-8">
           <p className="display text-4xl leading-[1.1] md:text-5xl">
-            AI Wrapper is a services company for a world where customers ask
-            machines for recommendations and the best-run businesses are
-            increasingly automated.
+            AI Wrapper is a development and marketing company for a world where
+            every brand can ship a website in a day, and only a few are worth
+            remembering.
           </p>
           <div className="grid gap-8 leading-relaxed text-stone sm:grid-cols-2">
             <p>
-              Most companies buy automation from one vendor, a website from
-              another and marketing from a third, then try to make them talk. We
-              think that split is the problem. The store that converts is what
-              makes the campaign pay; the automation that saves an hour is what
-              lets a team act on a lead in minutes.
+              Most companies hire a developer for the website and an agency for
+              the marketing, then try to make the two talk. We think that split
+              is the problem. The store that converts is what makes the campaign
+              pay, and the campaign is what makes the store worth building.
             </p>
             <p>
-              So we do all three. A single team that automates the boring work,
-              builds premium products you own, and makes content people share,
-              and is accountable for the result, not just the work.
+              So we do both. A single team that builds premium products you own
+              and makes content people share, and is accountable for the result,
+              not just the work.
             </p>
           </div>
         </Reveal>

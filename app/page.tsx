@@ -9,12 +9,10 @@ import { Arrow, ButtonLink, Eyebrow, JsonLd } from "@/components/ui";
 import { approach, homeFaqs, principles, services } from "@/lib/site";
 
 const ticker = [
-  "AI Automation",
-  "Python Automation",
   "Websites",
   "Apps",
   "Custom Software",
-  "E-commerce",
+  "E-commerce Stores",
   "Viral Content",
   "SEO",
   "AEO",
@@ -85,22 +83,24 @@ export default function Home() {
       <section className="shell flex min-h-[100svh] flex-col pt-[4.5rem]">
         <div className="flex flex-1 flex-col justify-center py-16 md:py-20">
           <div className="animate-fade" style={{ animationDelay: "100ms" }}>
-            <Eyebrow className="text-stone">A new-age services company</Eyebrow>
+            <Eyebrow className="text-stone">
+              Development &amp; digital marketing
+            </Eyebrow>
           </div>
           <h1 className="display mt-8 text-[clamp(3.5rem,11.5vw,11.5rem)]">
-            <HeroLine delay={150}>
-              Be the <em className="text-ember">answer.</em>
+            <HeroLine delay={150}>Build it premium.</HeroLine>
+            <HeroLine delay={280}>
+              Make it <em className="text-ember">famous.</em>
             </HeroLine>
-            <HeroLine delay={280}>Automate the rest.</HeroLine>
           </h1>
           <div
             className="mt-10 grid animate-fade gap-8 md:mt-14 md:grid-cols-12"
             style={{ animationDelay: "650ms" }}
           >
             <p className="max-w-xl text-lg leading-relaxed text-stone md:col-span-6 md:text-xl">
-              We automate the boring work with AI and Python, build premium
-              websites, apps and stores that don&rsquo;t look vibe-coded, and
-              make content people actually share.
+              We design and build premium websites, apps, custom software and
+              e-commerce stores. Then we grow them with viral content, SEO, AEO,
+              GEO and performance ads on Meta, Google and ChatGPT.
             </p>
             <div className="flex flex-wrap items-start gap-3 md:col-span-6 md:justify-end">
               <ButtonLink href="/contact">Start a project</ButtonLink>
@@ -112,7 +112,7 @@ export default function Home() {
         </div>
 
         <div
-          className="grid animate-fade grid-cols-2 gap-y-4 border-t border-ink/15 py-6 md:grid-cols-4"
+          className="grid animate-fade grid-cols-1 gap-y-3 border-t border-ink/15 py-6 sm:grid-cols-3"
           style={{ animationDelay: "850ms" }}
         >
           {services.map((s) => (
@@ -125,7 +125,7 @@ export default function Home() {
               <span className="link-line pb-0.5">{s.name}</span>
             </Link>
           ))}
-          <p className="eyebrow self-baseline text-stone md:text-right">
+          <p className="eyebrow self-baseline text-stone sm:text-right">
             Mumbai · Worldwide
           </p>
         </div>
@@ -163,9 +163,9 @@ export default function Home() {
             AI made it easy to build the same website and post the same reel as
             everyone else.{" "}
             <span className="text-stone">
-              We use it the other way: to take the boring work off your team,
-              so the things your customers actually see can be crafted,
-              distinctive and worth sharing.
+              We do the opposite. We build products that look like your brand
+              and make content people actually stop for, then put both in front
+              of the customers most likely to buy.
             </span>
           </p>
         </Reveal>
@@ -173,56 +173,56 @@ export default function Home() {
 
       {/* Services */}
       <section id="services" className="shell pb-24 md:pb-40">
-        <div className="flex items-end justify-between gap-6 pb-10">
-          <div>
+        <div className="grid gap-8 pb-12 md:grid-cols-12 md:pb-16">
+          <div className="md:col-span-7">
             <Eyebrow className="text-stone">What we do</Eyebrow>
             <h2 className="display mt-6 text-5xl md:text-7xl">
-              Three practices, one team.
+              Two services. <em className="text-ember">One team.</em>
             </h2>
           </div>
-          <Link
-            href="/services"
-            className="link-line hidden shrink-0 pb-0.5 text-sm md:block"
-          >
-            All services
-          </Link>
+          <p className="self-end leading-relaxed text-stone md:col-span-4 md:col-start-9">
+            We build the place where customers buy, and we bring the customers
+            to it. Hire us for one, or let the same team run both.
+          </p>
         </div>
 
-        <div className="border-t border-ink/15">
+        <div className="grid border-t border-ink/15 lg:grid-cols-2">
           {services.map((s, i) => (
-            <Reveal key={s.slug} delay={i * 0.05}>
-              <Link
-                href={`/services/${s.slug}`}
-                className="group grid gap-6 border-b border-ink/15 py-10 transition-colors duration-500 hover:bg-bone/60 md:grid-cols-12 md:gap-8 md:px-4 md:py-14"
-              >
-                <p className="eyebrow pt-3 text-stone md:col-span-1">
-                  {s.index}
+            <Reveal
+              key={s.slug}
+              delay={i * 0.08}
+              className={`flex flex-col border-b border-ink/15 py-12 md:py-16 lg:border-b-0 ${
+                i === 0 ? "lg:pr-12" : "lg:border-l lg:pl-12"
+              }`}
+            >
+              <div className="flex items-baseline justify-between">
+                <p className="eyebrow text-ember">{s.index}</p>
+                <p className="eyebrow text-stone">
+                  {i === 0 ? "We build it" : "We grow it"}
                 </p>
-                <div className="md:col-span-5">
-                  <h3 className="display text-4xl transition-colors duration-300 group-hover:text-ember md:text-6xl">
-                    {s.name}
-                  </h3>
-                  <p className="mt-4 font-serif text-xl italic text-stone md:text-2xl">
-                    {s.tagline}
-                  </p>
-                </div>
-                <div className="md:col-span-5">
-                  <p className="leading-relaxed text-stone">{s.short}</p>
-                  <ul className="mt-6 flex flex-wrap gap-2">
-                    {s.capabilities.map((c) => (
-                      <li
-                        key={c.title}
-                        className="rounded-full border border-ink/15 px-3 py-1 text-[0.8125rem] text-ink"
-                      >
-                        {c.title.split(":")[0]}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div className="hidden justify-end pt-3 md:col-span-1 md:flex">
-                  <Arrow className="h-5 w-5 transition-transform duration-500 ease-expo group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-ember" />
-                </div>
-              </Link>
+              </div>
+              <h3 className="display mt-10 text-5xl md:text-7xl">{s.name}</h3>
+              <p className="mt-3 font-serif text-2xl italic text-stone">
+                {s.tagline}
+              </p>
+              <p className="mt-8 max-w-xl leading-relaxed">{s.summary}</p>
+
+              <ul className="mt-10 grid gap-x-8 border-t border-ink/15 sm:grid-cols-2">
+                {s.highlights.map((h) => (
+                  <li key={h.title} className="border-b border-ink/15 py-5">
+                    <p className="font-medium tracking-tight">{h.title}</p>
+                    <p className="mt-1.5 text-sm leading-relaxed text-stone">
+                      {h.body}
+                    </p>
+                  </li>
+                ))}
+              </ul>
+
+              <div className="mt-10 lg:mt-auto lg:pt-10">
+                <ButtonLink href={`/services/${s.slug}`}>
+                  Explore {s.name}
+                </ButtonLink>
+              </div>
             </Reveal>
           ))}
         </div>
@@ -233,9 +233,10 @@ export default function Home() {
         <div className="shell py-24 md:py-40">
           <div className="grid gap-8 pb-14 md:grid-cols-12 md:pb-20">
             <div className="md:col-span-7">
-              <Eyebrow className="text-stone">Development</Eyebrow>
+              <Eyebrow className="text-stone">01 · Development</Eyebrow>
               <h2 className="display mt-6 text-5xl md:text-7xl">
-                Not another <em className="text-ember">vibe&#8209;coded</em> website.
+                Not another <em className="text-ember">vibe&#8209;coded</em>{" "}
+                website.
               </h2>
             </div>
             <div className="self-end md:col-span-4 md:col-start-9">
@@ -254,13 +255,36 @@ export default function Home() {
             </div>
           </div>
           <VibeVsPremium />
+
+          <Link
+            href="/services/development#ecommerce"
+            className="group mt-16 grid gap-6 rounded-2xl bg-ink p-8 text-paper transition-colors duration-500 hover:bg-coal md:mt-24 md:grid-cols-12 md:items-center md:p-12"
+          >
+            <div className="md:col-span-7">
+              <p className="eyebrow text-ash">E-commerce</p>
+              <p className="display mt-4 text-4xl md:text-5xl">
+                Stop paying a platform on{" "}
+                <em className="text-ember">every sale.</em>
+              </p>
+            </div>
+            <div className="md:col-span-4 md:col-start-9">
+              <p className="leading-relaxed text-ash">
+                Instead of renting a Shopify store, own a custom one with
+                payment gateway and delivery integration built in.
+              </p>
+              <p className="mt-5 inline-flex items-center gap-3 text-sm font-medium">
+                See how it works
+                <Arrow className="transition-transform duration-500 ease-expo group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+              </p>
+            </div>
+          </Link>
         </div>
       </section>
 
       {/* Content */}
       <section className="shell py-24 md:py-40">
         <div className="pb-14 md:pb-20">
-          <Eyebrow className="text-stone">Content</Eyebrow>
+          <Eyebrow className="text-stone">02 · Digital marketing</Eyebrow>
           <h2 className="display mt-6 max-w-5xl text-5xl md:text-7xl">
             No boring AI reels.{" "}
             <em className="text-ember">Content people share.</em>
@@ -274,16 +298,16 @@ export default function Home() {
         <div className="shell py-24 md:py-40">
           <div className="grid gap-10 pb-14 md:grid-cols-12 md:pb-20">
             <div className="md:col-span-7">
-              <Eyebrow className="text-ash">New-age marketing</Eyebrow>
+              <Eyebrow className="text-ash">Search in the AI era</Eyebrow>
               <h2 className="display mt-6 text-5xl md:text-7xl">
                 Ranking is no longer the finish line.{" "}
                 <em className="text-ember">Being cited is.</em>
               </h2>
             </div>
             <p className="self-end leading-relaxed text-ash md:col-span-4 md:col-start-9">
-              People still search, but more and more, an AI answers. We
-              optimise for all three surfaces, so your brand shows up whether
-              someone types, taps or asks.
+              People still search, but more and more, an AI answers. We optimise
+              for all three surfaces, so your brand shows up whether someone
+              types, taps or asks.
             </p>
           </div>
 
@@ -330,7 +354,7 @@ export default function Home() {
           <div className="md:col-span-7">
             <Eyebrow className="text-stone">Approach</Eyebrow>
             <h2 className="display mt-6 text-5xl md:text-7xl">
-              A system that compounds, not a list of deliverables.
+              From first sketch to steady growth.
             </h2>
           </div>
         </div>
